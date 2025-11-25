@@ -1,6 +1,6 @@
 # Praktikum 9 - PHP Modular
 
-Aplikasi manajemen inventori barang berbasis web menggunakan konsep **PHP Modular** dengan arsitektur MVC sederhana.
+Aplikasi manajemen inventori barang berbasis web menggunakan konsep **PHP Modular**.
 
 ## Informasi Mahasiswa
 
